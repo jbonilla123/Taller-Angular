@@ -1,1 +1,29 @@
-/* You can add global styles to this file, and also import other style files */
+.title {
+  background-color: #17a2b8;
+  padding: 10px;
+}
+.row {
+  margin-top: 20px;
+}
+
+table {
+  background-color: #f2f2f2;
+  width: auto;
+}
+
+thead {
+  background-color: white;
+}
+
+tbody tr {
+  background-color: #f7f7f7;
+}
+
+a {
+  color: #007bff;
+}
+
+.card {
+  margin-top: 20px;
+  max-width: 350px;
+}

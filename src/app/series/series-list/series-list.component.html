@@ -1,0 +1,60 @@
+<div class="container mt-3">
+  
+  <h2 class="title">TV Series</h2>
+
+  <div class="row">
+
+    <div class="col-8">
+
+      <table class="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Channel</th>
+            <th>Seasons</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let serie of series">
+            <td><strong>{{ serie.id }}</strong></td>
+
+            <td>
+              <a href="#" (click)="selectSeries(serie); $event.preventDefault()">
+                {{ serie.name }}
+              </a>
+            </td>
+
+            <td>{{ serie.channel }}</td>
+            <td>{{ serie.seasons }}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Seasons average: {{ promedio }}</p>
+    </div>
+
+    <div class="col-4">
+      <div *ngIf="selectedSerie" class="card">
+
+        <img 
+          class="card-img-top"
+          [src]="selectedSerie.poster"
+          alt="selectedSerie.name"
+          title = "Series Name">
+
+        <div class="card-body">
+          <h5 class="card-title">{{ selectedSerie.name }}</h5>
+          <p class="card-text">{{ selectedSerie.description }}</p>
+
+          <a [href]="selectedSerie.webpage" target="_blank">
+            {{ selectedSerie.webpage }}
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
