@@ -9,7 +9,7 @@ import { environment } from '../../environments/environment.development';
 })
 export class SeriesService {
 
-  private apiUrl = environment.baseUrl + 'series.json';
+  private apiUrl = environment.baseUrl + 'series.json?t=' + new Date().getTime();
 
   constructor(private http: HttpClient) {}
 
